@@ -1,7 +1,6 @@
-# About me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Autonomous Mobile Robots / 自律移動ロボットの研究" width="100%">
+</picture>
 
-1. I'm a student at Chiba Institute of Technology.  
-
-2. I'm conducting research and studying autonomous mobile robots.  
-
-![](https://github-readme-stats.vercel.app/api/top-langs?username=wadajun8&show_icons=true&locale=en&layout=compact)
+- Student at Chiba Institute of Technology / 千葉工業大学 学生
